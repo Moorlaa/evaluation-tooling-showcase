@@ -27,12 +27,12 @@ The package includes a Codex adapter and portable ChatGPT workflow documents. Th
 
 ## Verified work
 
-On **27 November 2026**, **729 synthetic software regression tests passed** across the adapter, reviewer, repair and construction packages, rerun in temporary copies of the installed tools.
+Local verification on **27 November 2026** checked rejection of changed file identities, stale evidence, revisions outside their declared scope and inconsistent input delivery. The synthetic regression suites passed across the adapter, reviewer, repair and construction packages.
 
-An additional input-integrity check passed on **1,009 fixed and seeded UTF-8 payloads**. It checked lossless reconstruction, complete byte coverage, chunk boundaries and content hashes across long lines, mixed scripts, combining characters and emoji.
+A separate deterministic check verified exact reconstruction and complete byte coverage across long lines, mixed scripts, combining characters, emoji and chunk boundaries.
 
-Claude integration package checks verified repeatable registration, preservation of unrelated settings and supplied source, local help-command handling and release integrity.
+Claude integration package checks verified repeatable registration, preservation of unrelated settings and supplied source, local help command handling and release integrity.
 
-[Verification details](VERIFICATION.md) describe the exercised cases and observed software behavior.
+[Verification details](VERIFICATION.md) record the exercised invariants, test totals and observed software behavior.
 
 Source code, skill instructions, evaluation rules and task material remain private.
