@@ -4,6 +4,12 @@ Private evaluation tooling for keeping technical review evidence tied to the exa
 
 I developed custom Python integration, validation and repair tools around the review workflow. The engineering work spans input delivery, artifact identity, evidence freshness and controlled revisions. External evaluation definitions and scoring remain separate from my tooling.
 
+## Professional frontier-model evaluation
+
+As an **Outlier Super Reviewer**, I contribute benchmark tasks, reference solutions and quality feedback to **frontier-model training and evaluation**, across expert STEM reasoning and **CUA V3 computer-use agents**. I develop and validate ground truths, review and refine rubric criteria and scoring weights, and test automated verifiers against model and agent outputs.
+
+I investigate false passes, false rejections and disputed scores by checking the reference solution, scoring rules and recorded actions. The goal is to catch the intended failure while preserving valid answers. Professional tasks and model/client identities remain confidential; this repository presents my own tooling around that work.
+
 ## The engineering problem
 
 A technical review connects several moving parts: source requirements, input files, reference artifacts, reviewer evidence and a final report. Each can change independently. The tooling checks those relationships explicitly so that a result remains traceable through an edit or a new review run.
@@ -27,7 +33,7 @@ The package includes a Codex adapter and portable ChatGPT workflow documents. Th
 
 ## Verified work
 
-Local verification on **27 November 2026** checked rejection of changed file identities, stale evidence, revisions outside their declared scope and inconsistent input delivery. The synthetic regression suites passed across the adapter, reviewer, repair and construction packages.
+Local verification on **27 November 2026** checked rejection of changed file identities, stale evidence, revisions outside their declared scope and inconsistent input delivery. The **729 synthetic software regression tests** passed across the adapter, reviewer, repair and construction packages. This is a tooling test count, separate from professional model-evaluation work.
 
 A separate deterministic check verified exact reconstruction and complete byte coverage across long lines, mixed scripts, combining characters, emoji and chunk boundaries.
 
