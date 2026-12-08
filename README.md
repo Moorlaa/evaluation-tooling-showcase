@@ -8,9 +8,11 @@ I developed custom Python integration, validation and repair tools around the re
 
 ## Professional evaluation of frontier AI models
 
-As an **Outlier Super Reviewer**, I contribute benchmark tasks, reference solutions and quality feedback to **training and evaluation of frontier AI models**, across expert STEM reasoning and **CUA V3 agents for computer use**. I develop and validate ground truths, review and refine rubric criteria and scoring weights, and test automated verifiers against model and agent outputs.
+As an **Outlier L10 Super Reviewer**, I contribute benchmark tasks, reference solutions and quality feedback to **training and evaluation of frontier AI models**, across expert STEM reasoning and **CUA V3 agents for computer use**. I develop and validate ground truths, review and refine rubric criteria and scoring weights, and test automated verifiers against model and agent outputs.
 
-I investigate false passes, false rejections and disputed scores by checking the reference solution, scoring rules and recorded actions. The goal is to catch the intended failure while preserving valid answers. Professional tasks and model/client identities remain confidential; this repository presents my own tooling around that work.
+I investigate false passes, false rejections and disputed scores by checking the reference solution, scoring rules and recorded actions. I check whether low scores reflect real task difficulty or grading errors, while preserving valid alternative solutions. Professional tasks and model/client identities remain confidential; this repository presents my own tooling around that work.
+
+My responsibilities include final QC, task remediation and contributor calibration. My workflow uses blind, independent checks from the original inputs, reproduces calculations with different methods and includes separate rendering checks. I test rubrics against valid alternatives and plausible incorrect outputs, then rerun the checks after revisions.
 
 ## The engineering problem
 
